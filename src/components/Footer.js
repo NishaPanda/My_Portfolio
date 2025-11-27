@@ -47,7 +47,7 @@ export default function Footer() {
             <div className="lg:col-span-2">
               <div className="mb-6">
                 <h3 className="text-3xl font-bold mb-4">
-                  John <span className="text-gradient bg-gradient-to-r from-primary-400 to-purple-400 bg-clip-text text-transparent">Doe</span>
+                  Nisha <span className="text-gradient bg-gradient-to-r from-primary-400 to-purple-400 bg-clip-text text-transparent">Panda</span>
                 </h3>
                 <p className="text-gray-300 leading-relaxed max-w-md">
                   Final year Computer Science student passionate about creating innovative solutions

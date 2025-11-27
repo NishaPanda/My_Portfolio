@@ -63,16 +63,14 @@ export default function Experience() {
             <div className="absolute left-8 md:left-1/2 transform md:-translate-x-px top-0 bottom-0 w-0.5 bg-primary-200"></div>
 
             {experiences.map((exp, index) => (
-              <div key={exp.id} className={`relative flex items-center mb-12 ${
-                index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
-              }`}>
+              <div key={exp.id} className={`relative flex items-center mb-12 ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
+                }`}>
                 {/* Timeline Dot */}
                 <div className="absolute left-8 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary-600 rounded-full border-4 border-white shadow-lg z-10"></div>
 
                 {/* Content Card */}
-                <div className={`ml-16 md:ml-0 md:w-1/2 ${
-                  index % 2 === 0 ? 'md:pr-12' : 'md:pl-12'
-                }`}>
+                <div className={`ml-16 md:ml-0 md:w-1/2 ${index % 2 === 0 ? 'md:pr-12' : 'md:pl-12'
+                  }`}>
                   <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
                     {/* Header */}
                     <div className="flex items-start justify-between mb-4">
@@ -85,11 +83,10 @@ export default function Experience() {
                           <p className="text-primary-600 font-semibold">{exp.company}</p>
                         </div>
                       </div>
-                      <span className={`px-3 py-1 rounded-full text-sm font-medium ${
-                        exp.type === 'Internship' 
-                          ? 'bg-blue-100 text-blue-700' 
+                      <span className={`px-3 py-1 rounded-full text-sm font-medium ${exp.type === 'Internship'
+                          ? 'bg-blue-100 text-blue-700'
                           : 'bg-green-100 text-green-700'
-                      }`}>
+                        }`}>
                         {exp.type}
                       </span>
                     </div>
@@ -152,7 +149,7 @@ export default function Experience() {
             <h3 className="text-3xl font-bold text-gray-800 text-center mb-12">
               Certifications & <span className="text-gradient">Achievements</span>
             </h3>
-            
+
             <div className="grid md:grid-cols-3 gap-6">
               {certifications.map((cert, index) => (
                 <div
@@ -176,12 +173,17 @@ export default function Experience() {
             <div className="bg-white rounded-2xl p-8 shadow-lg border border-gray-100 max-w-4xl mx-auto">
               <h3 className="text-2xl font-bold text-gray-800 mb-4">Ready for New Opportunities</h3>
               <p className="text-gray-600 mb-6">
-                I'm actively seeking full-time opportunities where I can contribute my skills and continue growing 
+                I'm actively seeking full-time opportunities where I can contribute my skills and continue growing
                 as a software developer. Let's discuss how I can add value to your team.
               </p>
-              <button className="bg-primary-600 hover:bg-primary-700 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 shadow-lg hover:shadow-xl">
+              <a
+                href="https://www.linkedin.com/in/nisha-panda-973587287/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block bg-primary-600 hover:bg-primary-700 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 shadow-lg hover:shadow-xl"
+              >
                 Let's Connect
-              </button>
+              </a>
             </div>
           </div>
         </div>
